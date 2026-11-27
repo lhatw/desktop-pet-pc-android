@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">小雪桌宠</string>
+    <string name="notif_channel">桌宠服务</string>
+    <string name="notif_title">小雪</string>
+    <string name="notif_text">正在桌面陪着你，点我打开菜单</string>
+</resources>
